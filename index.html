@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELOURA Luxury Bags</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#f8f5f0;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    background:#111;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:gold;
+    font-size:30px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+/* Hero */
+
+.hero{
+    height:90vh;
+    background:url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=1400&auto=format&fit=crop') center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.55);
+    padding:40px;
+    border-radius:18px;
+    color:white;
+}
+
+.hero h1{
+    font-size:58px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:20px;
+    margin:12px 0;
+}
+
+.quote{
+    font-style:italic;
+    color:gold;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:gold;
+    color:black;
+    border:none;
+    padding:12px 28px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* Products */
+
+.products{
+    padding:70px 8%;
+    text-align:center;
+}
+
+.products h2{
+    font-size:38px;
+    margin-bottom:35px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    justify-content:center;
+}
+
+.card{
+    width:300px;
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.25);
+}
+
+.card img{
+    width:100%;
+    height:340px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin-top:15px;
+    font-size:22px;
+}
+
+.card p{
+    color:#777;
+    margin:10px 0 20px;
+}
+
+/* Footer */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:22px;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">VELOURA</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Collection</a>
+        <a href="#">Luxury Bags</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Luxury Bags & Purses</h1>
+        <p>Elegant • Royal • Timeless</p>
+
+        <p class="quote">
+            "Not just a bag — a statement of grace."
+        </p>
+
+        <button class="btn">Explore Collection</button>
+    </div>
+</section>
+
+<section class="products">
+
+    <h2>Featured Collection</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop">
+            <h3>Royal Tote</h3>
+            <p>Luxury Designer Bag</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=800&auto=format&fit=crop">
+            <h3>Golden Charm</h3>
+            <p>Elegant Evening Purse</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop">
+            <h3>Velvet Luxe</h3>
+            <p>Premium Fashion Collection</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 VELOURA | Crafted with Elegance
+</footer>
+
+</body>
+</html>
